@@ -13,3 +13,5 @@ The [batch scripts](../run/AGENTS.md) pick up every top-level `.cpp` here. Each 
 [`include/`](include/) holds workload-local search and puzzle code. Sudoku uses `Sudoku.h` and `BreadthFirstSearch.h`. Countdown uses `Countdown.h`.
 
 The [benchmarker](../core/AGENTS.md) hides stdout and scores process elapsed time. For workload changes, compile and run the affected workload directly to check its output and exit status. Elapsed time alone can miss throughput gains in the prime sieves, and `primes2.cpp` returns the prime count on success.
+
+With the pinned GCC 13.2 environment, `primes2.cpp` needs `-pthread` to link. The harness does not supply it.
