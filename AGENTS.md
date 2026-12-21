@@ -5,8 +5,8 @@ This BSc dissertation project searches GNU C++ compiler flags for one C++ worklo
 ## Start here
 
 - [`flag_controller.py`](flag_controller.py) is the CLI entry point. It loads the search space, chooses an optimiser, exports the winning flags, and compares them with a reference. [`helpers/cli_arguments.py`](helpers/cli_arguments.py) defines the CLI defaults.
-- [`core/`](core/) handles flag validation and timing. [`reader/`](reader/) and [`flags/`](flags/) define how the search space and O3 reference are loaded.
-- [`optimisers/`](optimisers/) owns how candidates are proposed, scored, and tracked.
+- [Flag validation and timing](core/AGENTS.md) covers the scoring pipeline. [Flag files and readers](reader/AGENTS.md) covers the search space and O3 reference.
+- [Search methods](optimisers/AGENTS.md) covers candidate selection, evaluation budgets, and how winners are tracked.
 - [`run/`](run/) contains the dissertation experiment recipes. [`test_cases/`](test_cases/) contains the C++ workloads they measure.
 
 ## Local checks
